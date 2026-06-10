@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman SPMB SDN Drajidan 2026/2027</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7 text-center">
+                
+                <div class="mb-4 text-center">
+                    <img src="logo.jpg" alt="Logo SD Negeri Drajidan" class="logo-sekolah mb-3">
+                    
+                    <h2 class="fw-bold text-success">SD NEGERI DRAJIDAN</h2>
+                    <h5 class="text-secondary">Pengumuman Sistem Penerimaan Murid Baru (SPMB)</h5>
+                    <p class="text-muted">Tahun Ajaran 2026/2027</p>
+                </div>
+
+                <div class="card shadow-sm border-0 rounded-4 p-4 mb-4">
+                    <div class="card-body">
+                        <label for="inputNomor" class="form-label fw-semibold mb-3">Masukkan Nomor Pendaftaran Calon Murid:</label>
+                        <div class="input-group mb-3">
+                            <input type="text" id="inputNomor" class="form-control form-control-lg rounded-start-3" placeholder="Contoh: SPMB2026001" autocomplete="off">
+                            <button class="btn btn-success btn-lg px-4 rounded-end-3" type="button" id="btnCari">Cek Hasil</button>
+                        </div>
+                        <small class="text-muted d-block text-start">*Pastikan nomor pendaftaran sesuai dengan kartu bukti pendaftaran.</small>
+                    </div>
+                </div>
+
+                <div id="loading" class="text-center my-3 d-none">
+                    <div class="spinner-border text-success" role="status">
+                        <span class="visually-hidden">Memuat...</span>
+                    </div>
+                    <p class="text-muted mt-2">Sedang memeriksa database...</p>
+                </div>
+
+                <div id="boxHasil" class="d-none">
+                    </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
