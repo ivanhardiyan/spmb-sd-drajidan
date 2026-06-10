@@ -80,8 +80,8 @@ function tampilkanHasil(siswa) {
             <div class="card border-0 shadow rounded-4 p-4 mb-4 text-start bg-white fade-in border-start border-5 border-success">
                 <div class="text-center mb-4">
                     <h1 class="display-4">🎉</h1>
-                    <h3 class="fw-bold text-success">SELAMAT! ANDA NYATAKAN LULUS</h3>
-                    <p class="text-muted">Seleksi Penerimaan Murid Baru SDN Drajidan</p>
+                    <h3 class="fw-bold text-success">SELAMAT! ANDA NYATAKAN DITERIMA</h3>
+                    <p class="text-muted">Pemetaan Calon Murid Kelas 1 SPMB SDN Drajidan</p>
                 </div>
                 <hr>
                 <table class="table table-borderless fs-6">
@@ -124,7 +124,7 @@ function tampilkanHasil(siswa) {
             <div class="card border-0 shadow rounded-4 p-4 mb-4 text-start bg-white fade-in border-start border-5 border-secondary">
                 <div class="text-center mb-4">
                     <h3 class="fw-bold text-secondary">Terima Kasih Telah Mendaftar</h3>
-                    <p class="text-muted">Hasil Seleksi SPMB SDN Drajidan</p>
+                    <p class="text-muted">Hasil Pemetaan SPMB SDN Drajidan</p>
                 </div>
                 <hr>
                 <table class="table table-borderless fs-6 mb-3">
